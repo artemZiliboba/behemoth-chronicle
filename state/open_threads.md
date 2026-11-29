@@ -141,3 +141,6 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-11-28
 - Echo of the established chess acquaintance and closed indoor-chess-room discovery thread: Behemoth lost their unarranged seventh game on time, making the score 3–2–2 (three gray-haired player wins, two Behemoth wins, two draws). No eighth game was arranged; no debt, fee, promise, obligation or new thread. His sole pawn was moved one square at home, with no change in ownership. Communal-kitchen-mouse remains open, last confirmed minimum two mice, both passages unsealed; no fresh evidence or repair. Theatre threads remain closed.
+
+## 2026-11-29
+- Ordinary-life record, no new thread: Behemoth borrowed the opposite-room neighbor's pencil only long enough to write the established seven-game score 3:2:2 on the reverse of his own paid punched tram ticket and explained the figures to her. He returned her pencil immediately and left his ticket numbers-up beside the cardboard board and pawn. No new chess game or arrangement; indoor-chess-room remains closed and the score is unchanged. The communal-kitchen-mouse thread stays open, last substantively touched 2026-11-26, with at least two mice confirmed and both routes unsealed; no new evidence or remedy today. Theatre threads remain closed. No new debt, promise, loan, injury, appointment or story thread arose.
