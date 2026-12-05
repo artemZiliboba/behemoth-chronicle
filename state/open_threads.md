@@ -158,3 +158,6 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-12-03
 - Thread development: Behemoth and the opposite-room neighbor observed one gray mouse fail to pass the covered skirting-board gap and escape beneath the floorboard near the stove. The two nails and tight-fitting strip remain intact on inspection; long-term effectiveness is unproven. The remaining gap is open and used, so communal-kitchen-mouse remains open. Minimum confirmed count two from 2026-11-26; today's mouse is unidentified. No additional repair, capture, trap, obligation or new thread. Chess score 3–2–2, no eighth game arranged; theatre and chess discovery threads remain closed.
+
+## 2026-12-05
+- Ordinary-life record, no new thread: Behemoth silently bought a thin coverless booklet of fables from an unnamed secondhand bookseller, paid cash in full, read one fable at home and kept the booklet on his table. No continuing acquaintance, debt, loan, promise, appointment or speech disclosure arose. Communal-kitchen-mouse remains open, last touched 2026-12-03; the nailed strip was last inspected intact then and the separate floorboard gap remains open as last observed. No new observation or intervention. Chess score 3–2–2, no eighth game scheduled. Closed threads remain closed. No event is inferred for the unrecorded 2026-12-04.
