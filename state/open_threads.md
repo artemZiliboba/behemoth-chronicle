@@ -161,3 +161,15 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-12-05
 - Ordinary-life record, no new thread: Behemoth silently bought a thin coverless booklet of fables from an unnamed secondhand bookseller, paid cash in full, read one fable at home and kept the booklet on his table. No continuing acquaintance, debt, loan, promise, appointment or speech disclosure arose. Communal-kitchen-mouse remains open, last touched 2026-12-03; the nailed strip was last inspected intact then and the separate floorboard gap remains open as last observed. No new observation or intervention. Chess score 3–2–2, no eighth game scheduled. Closed threads remain closed. No event is inferred for the unrecorded 2026-12-04.
+
+## borrowed-fable-book
+- Status: open
+- Opened: 2026-12-06
+- Last touched: 2026-12-06
+- Description: Behemoth freely lent the opposite-room neighbor his thin coverless booklet of fables purchased on 2026-12-05. She took it to her room to read and said she would return it after reading. He asked her not to fold its page corners.
+- Stakes / consequence: The booklet remains his property but is temporarily in the neighbor's custody. No fixed return date, payment or separate favor is owed; the loan is a small sign of established mutual trust. Its former place on his table remains empty.
+- Plausible triggers: The neighbor finishes reading, discusses a fable, or returns the booklet.
+- Closure condition: The booklet is returned to Behemoth or its disposition is explicitly settled.
+
+## 2026-12-06
+- Ordinary-life episode: Behemoth lent the neighbor his own booklet of fables. She promised to return it after reading without a fixed date; borrowed-fable-book is open. Communal-kitchen-mouse remains open, last touched 2026-12-03, with no new sighting or repair. Chess score remains 3–2–2, no eighth game scheduled. Closed threads remain closed; no payment, debt, injury, appointment or new speech disclosure arose.
