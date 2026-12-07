@@ -173,3 +173,6 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-12-06
 - Ordinary-life episode: Behemoth lent the neighbor his own booklet of fables. She promised to return it after reading without a fixed date; borrowed-fable-book is open. Communal-kitchen-mouse remains open, last touched 2026-12-03, with no new sighting or repair. Chess score remains 3–2–2, no eighth game scheduled. Closed threads remain closed; no payment, debt, injury, appointment or new speech disclosure arose.
+
+## 2026-12-07
+- Ordinary-life record, no new thread: Behemoth listened to an unnamed accordion player at the gate of a neighboring courtyard, freely contributed one coin and returned home. No speech disclosure, continuing acquaintance or obligation arose. Borrowed-fable-book remains open, last touched 2026-12-06: the booklet remains his property in the neighbor's custody, with return promised after reading and no fixed date. Communal-kitchen-mouse remains open, last touched 2026-12-03, with no new evidence or repair. Chess score remains 3–2–2, no eighth game scheduled. Closed threads remain closed.
