@@ -179,3 +179,6 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-12-08
 - Thread development: The opposite-room neighbor returned Behemoth's fable booklet after reading. He found no folded corners and restored it to its former place on his table; borrowed-fable-book is closed. No new loan, obligation, payment, appointment or disclosure. Communal-kitchen-mouse remains open, last touched 2026-12-03, with no fresh evidence or repair. Chess score 3–2–2, no eighth game scheduled. Other closed threads stay closed.
+
+## 2026-12-09
+- Ordinary-life record, no new thread: Behemoth bought a small piece of cheese, paying in full without speaking, and ate all of it at home on his own saucer. He washed and dried the saucer, restored it beneath the mug and discarded the wrapping. His conversation with the neighbor did not reopen borrowed-fable-book; the booklet remains his and in his custody. Communal-kitchen-mouse remains open, last touched 2026-12-03, without new sighting or repair; the floorboard gap was last observed open and used, and the nailed strip intact. Chess score remains 3–2–2, no eighth game scheduled. No new debt, promise, appointment, injury, acquaintance or disclosure; closed threads stay closed.
