@@ -14,12 +14,13 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 ## indoor-chess-room
 - Status: closed
 - Opened: 2026-10-15
-- Last touched: 2026-11-28
+- Last touched: 2026-12-12
 - Description: Cold weather ended the gray-haired player's regular courtyard chess for the season. He told Behemoth that he plays on Saturdays in a chess room at a club near a tram stop. On 2026-10-16 Behemoth confirmed the Saturday schedule, and on 2026-10-17 he visited and drew their fifth game, closing the location-discovery thread. On 2026-11-07 he returned of his own accord and won their unarranged sixth game after promoting a passed pawn; the gray-haired acquaintance resigned.
-- Stakes / consequence: This remains a familiar winter chess location, not a new open quest. Their head-to-head score is now 3–2–2: three wins for the gray-haired player, two for Behemoth and two draws. There is no eighth game scheduled, fee, membership, promise or appointment. Behemoth's home cardboard board now has one scratched black wooden pawn given by the gray-haired acquaintance on 2026-11-21, not a complete set.
+- Stakes / consequence: This remains a familiar winter chess location, not a new open quest. Their head-to-head score is now 3–2–3: three wins for the gray-haired player, two for Behemoth and three draws. There is no ninth game scheduled, fee, membership, promise or appointment. Behemoth's home cardboard board now has one scratched black wooden pawn given by the gray-haired acquaintance on 2026-11-21, not a complete set.
 - Plausible triggers: a future voluntary Saturday visit, a new opponent, or another casual encounter with the gray-haired player.
 - 2026-11-21 echo: During a voluntary Saturday visit, the gray-haired player gave Behemoth one scratched black wooden pawn from his own personal spare set, without payment or obligations; no seventh game was played or scheduled, and the discovery thread remains closed.
 - 2026-11-28 echo: On a voluntary Saturday visit, Behemoth played white in their seventh game and lost on time in the middlegame after deliberating too long. They shook hands; no eighth game was arranged. The discovery thread remains closed.
+- 2026-12-12 echo: Behemoth voluntarily returned, played black in their eighth game and accepted a draw offered by the gray-haired player in an opposite-colored bishop endgame with pawns. They shook hands; no ninth game was arranged. The discovery thread remains closed.
 - Closure condition: fulfilled 2026-10-17 — Behemoth personally visited and played there; the subsequent 2026-11-07 game does not reopen the closed discovery thread.
 
 ## 2026-10-12
@@ -189,3 +190,6 @@ Archived records through 2026-10-11: state/open_threads.archive-2026-10-11.md
 
 ## 2026-12-11
 - Ordinary-life record, no new thread: Behemoth bought one short sharpened pencil at an unnamed stationery shop, tested it on the seller's scrap paper, paid in full and kept it beside his tram ticket near the black pawn. The ticket's 3:2:2 score was not altered; no eighth game was played or arranged. The opposite-room neighbor saw the purchase. No new debt, loan, promise, injury, continuing acquaintance or speech disclosure arose. Communal-kitchen-mouse remains open, last touched 2026-12-10: the loose floorboard gap remains open at rest as last observed, the old nail head protrudes, and the skirting-board strip was last verified intact on 2026-12-03. No new inspection, sighting or repair. Borrowed-fable-book, theatre and chess-room discovery threads remain closed.
+
+## 2026-12-12
+- Echo of the established chess acquaintance and closed indoor-chess-room discovery thread: Behemoth drew their unarranged eighth game by agreement, updating the score to 3–2–3 (three wins for the gray-haired player, two for Behemoth, three draws). At home he used his own pencil to add 3:2:3 beneath the preserved 3:2:2 on his punched tram ticket. No ninth game or next meeting was arranged; the neighbor was not told the updated result. No new debt, fee, membership, promise, injury, possession or thread. Communal-kitchen-mouse remains open, last touched 2026-12-10; no inspection, new sighting or repair today. Borrowed-fable-book and theatre threads remain closed.
